@@ -1,0 +1,28 @@
+aid: gpyou-ai
+name: GPYou
+description: 'GPYou is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/gpyou-ai/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-28'
+modified: '2026-12-28'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://gpyou.ai/
+- type: Documentation
+  url: https://gpyou.ai/docs
+x-submission-notes: 'OWNER SUBMISSION. Public GPU availability and pricing: GET https://app.gpyou.ai/v1/public/gpus?count=1.
+  MCP docs https://gpyou.ai/mcp.'
+x-submission-probe: 'probed 2026-12-28: site 200, invented path 404; docs 200, example GET 200'
